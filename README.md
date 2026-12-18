@@ -1,3 +1,4 @@
+[aces_up_solitaire completed.py](https://github.com/user-attachments/files/36526824/aces_up_solitaire.completed.py)
 # aces-up-solitaire
 A Python implementation of the Aces Up solitaire card game, built for CSC-201.
 A programmed version of the classic Aces Up solitaire card game.
